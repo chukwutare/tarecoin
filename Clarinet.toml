@@ -1,0 +1,10 @@
+[project]
+name = "tarecoin"
+version = "0.1.0"
+description = "Tarecoin fungible token implemented in Clarity"
+authors = ["anthony"]
+telemetry = false
+
+[contracts.tarecoin]
+path = "contracts/tarecoin.clar"
+depends_on = []
